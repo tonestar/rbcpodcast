@@ -8343,5 +8343,27 @@
     "durationSecs": 2136,
     "duration": "0:35:36",
     "normalized": true
+  },
+  {
+    "url": "https://www.rollestonbaptist.org.nz/messages/psalm-13/",
+    "slug": "psalm-13",
+    "title": "Psalm 13",
+    "speaker": "Joe Fleener",
+    "date": "15 November, 2026",
+    "series": "Psalms",
+    "topics": [
+      "Psalms"
+    ],
+    "fileId": "1o7I35S8HEp4axrcUvC-qdrOJDVuYjV4D",
+    "driveHref": "https://drive.google.com/file/d/1o7I35S8HEp4axrcUvC-qdrOJDVuYjV4D/view?usp=sharing",
+    "sitemapDate": "2026-11-15T13:06:01+13:00",
+    "category": "sermon",
+    "r2Url": "https://pub-78341e7c021e425e874803eed5498bb5.r2.dev/sermons/psalms/2026/psalm-13.mp3",
+    "status": "done",
+    "r2Key": "sermons/psalms/2026/psalm-13.mp3",
+    "sizeMB": 36,
+    "durationSecs": 2362,
+    "duration": "0:39:22",
+    "normalized": true
   }
 ]
