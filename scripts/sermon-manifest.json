@@ -8365,5 +8365,49 @@
     "durationSecs": 2362,
     "duration": "0:39:22",
     "normalized": true
+  },
+  {
+    "url": "https://www.rollestonbaptist.org.nz/messages/session-6-the-tongue-part-1/",
+    "slug": "session-6-the-tongue-part-1",
+    "title": "Session 6 – The Tongue – Part 1",
+    "speaker": "Joe Fleener",
+    "date": "22 November, 2026",
+    "series": "Respectable Sins",
+    "topics": [
+      "(Topical)"
+    ],
+    "fileId": "1s2WAk3L5NKQEcuJ4fDsYs3ChnooHdoYS",
+    "driveHref": "https://drive.google.com/file/d/1s2WAk3L5NKQEcuJ4fDsYs3ChnooHdoYS/view?usp=sharing",
+    "sitemapDate": "2026-11-22T13:03:42+13:00",
+    "category": "sermon",
+    "r2Url": "https://pub-78341e7c021e425e874803eed5498bb5.r2.dev/sermons/respectable-sins/2026/session-6-the-tongue-part-1.mp3",
+    "status": "done",
+    "r2Key": "sermons/respectable-sins/2026/session-6-the-tongue-part-1.mp3",
+    "sizeMB": 22.6,
+    "durationSecs": 1479,
+    "duration": "0:24:39",
+    "normalized": true
+  },
+  {
+    "url": "https://www.rollestonbaptist.org.nz/messages/psalm-14/",
+    "slug": "psalm-14",
+    "title": "Psalm 14",
+    "speaker": "Joe Fleener",
+    "date": "22 November, 2026",
+    "series": "Psalms",
+    "topics": [
+      "Psalms, Romans"
+    ],
+    "fileId": "12Zb0a2GG-Eka9v2mbCnbQxb8LyS4CsS3",
+    "driveHref": "https://drive.google.com/file/d/12Zb0a2GG-Eka9v2mbCnbQxb8LyS4CsS3/view?usp=sharing",
+    "sitemapDate": "2026-11-22T13:04:43+13:00",
+    "category": "sermon",
+    "r2Url": "https://pub-78341e7c021e425e874803eed5498bb5.r2.dev/sermons/psalms/2026/psalm-14.mp3",
+    "status": "done",
+    "r2Key": "sermons/psalms/2026/psalm-14.mp3",
+    "sizeMB": 35.5,
+    "durationSecs": 2324,
+    "duration": "0:38:44",
+    "normalized": true
   }
 ]
