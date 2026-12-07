@@ -8409,5 +8409,49 @@
     "durationSecs": 2324,
     "duration": "0:38:44",
     "normalized": true
+  },
+  {
+    "url": "https://www.rollestonbaptist.org.nz/messages/session-6-the-tongue-part-2/",
+    "slug": "session-6-the-tongue-part-2",
+    "title": "Session 6 – The Tongue – Part 2",
+    "speaker": "Joe Fleener",
+    "date": "29 November, 2026",
+    "series": "Respectable Sins",
+    "topics": [
+      "(Topical)"
+    ],
+    "fileId": "11Yb5YXKIYepCQmzW2cM8f8MrG5Eo6LpX",
+    "driveHref": "https://drive.google.com/file/d/11Yb5YXKIYepCQmzW2cM8f8MrG5Eo6LpX/view?usp=sharing",
+    "sitemapDate": "2026-11-29T13:06:02+13:00",
+    "category": "sermon",
+    "r2Url": "https://pub-78341e7c021e425e874803eed5498bb5.r2.dev/sermons/respectable-sins/2026/session-6-the-tongue-part-2.mp3",
+    "status": "done",
+    "r2Key": "sermons/respectable-sins/2026/session-6-the-tongue-part-2.mp3",
+    "sizeMB": 41.7,
+    "durationSecs": 2734,
+    "duration": "0:45:34",
+    "normalized": true
+  },
+  {
+    "url": "https://www.rollestonbaptist.org.nz/messages/psalm-98-joy-to-the-world/",
+    "slug": "psalm-98-joy-to-the-world",
+    "title": "Psalm 98 – Joy to the World",
+    "speaker": "Joe Fleener",
+    "date": "29 November, 2026",
+    "series": "Christmas Sermons",
+    "topics": [
+      "Luke, Psalms"
+    ],
+    "fileId": "1ae6CZY-W2wcX6ub8INH-ne-lw1gYmbaa",
+    "driveHref": "https://drive.google.com/file/d/1ae6CZY-W2wcX6ub8INH-ne-lw1gYmbaa/view?usp=sharing",
+    "sitemapDate": "2026-11-29T13:07:10+13:00",
+    "category": "sermon",
+    "r2Url": "https://pub-78341e7c021e425e874803eed5498bb5.r2.dev/sermons/christmas-sermons/2026/psalm-98-joy-to-the-world.mp3",
+    "status": "done",
+    "r2Key": "sermons/christmas-sermons/2026/psalm-98-joy-to-the-world.mp3",
+    "sizeMB": 32.9,
+    "durationSecs": 2156,
+    "duration": "0:35:56",
+    "normalized": true
   }
 ]
