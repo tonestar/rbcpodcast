@@ -8453,5 +8453,71 @@
     "durationSecs": 2156,
     "duration": "0:35:56",
     "normalized": true
+  },
+  {
+    "url": "https://www.rollestonbaptist.org.nz/messages/psalm-24/",
+    "slug": "psalm-24",
+    "title": "Psalm 24",
+    "speaker": "Joel Jacob",
+    "date": "21 December, 2026",
+    "series": "Christmas Sermons",
+    "topics": [
+      "Psalms"
+    ],
+    "fileId": "1YNmFa6_Xy16KiDZZIAQKsCoOeHpZMY4-",
+    "driveHref": "https://drive.google.com/file/d/1YNmFa6_Xy16KiDZZIAQKsCoOeHpZMY4-/view?usp=sharing",
+    "sitemapDate": "2026-12-21T05:35:15+13:00",
+    "category": "sermon",
+    "r2Url": "https://pub-78341e7c021e425e874803eed5498bb5.r2.dev/sermons/christmas-sermons/2026/psalm-24.mp3",
+    "status": "done",
+    "r2Key": "sermons/christmas-sermons/2026/psalm-24.mp3",
+    "sizeMB": 28.3,
+    "durationSecs": 1852,
+    "duration": "0:30:52",
+    "normalized": true
+  },
+  {
+    "url": "https://www.rollestonbaptist.org.nz/messages/psalm-45/",
+    "slug": "psalm-45",
+    "title": "Psalm 45",
+    "speaker": "Joel Jacob",
+    "date": "21 December, 2026",
+    "series": "Christmas Sermons",
+    "topics": [
+      "Psalms"
+    ],
+    "fileId": "1W70txQp1xB4HrQnqqVtBxzYBz_RuSgIr",
+    "driveHref": "https://drive.google.com/file/d/1W70txQp1xB4HrQnqqVtBxzYBz_RuSgIr/view?usp=sharing",
+    "sitemapDate": "2026-12-21T05:36:40+13:00",
+    "category": "sermon",
+    "r2Url": "https://pub-78341e7c021e425e874803eed5498bb5.r2.dev/sermons/christmas-sermons/2026/psalm-45.mp3",
+    "status": "done",
+    "r2Key": "sermons/christmas-sermons/2026/psalm-45.mp3",
+    "sizeMB": 29.6,
+    "durationSecs": 1939,
+    "duration": "0:32:19",
+    "normalized": true
+  },
+  {
+    "url": "https://www.rollestonbaptist.org.nz/messages/psalm-110/",
+    "slug": "psalm-110",
+    "title": "Psalm 110",
+    "speaker": "Joe Fleener",
+    "date": "21 December, 2026",
+    "series": "Christmas Sermons",
+    "topics": [
+      "Psalms"
+    ],
+    "fileId": "1o-3lUR5O2oFfXDfXnwP_M_mQW8GU1vJp",
+    "driveHref": "https://drive.google.com/file/d/1o-3lUR5O2oFfXDfXnwP_M_mQW8GU1vJp/view?usp=sharing",
+    "sitemapDate": "2026-12-21T05:38:01+13:00",
+    "category": "sermon",
+    "r2Url": "https://pub-78341e7c021e425e874803eed5498bb5.r2.dev/sermons/christmas-sermons/2026/psalm-110.mp3",
+    "status": "done",
+    "r2Key": "sermons/christmas-sermons/2026/psalm-110.mp3",
+    "sizeMB": 28.3,
+    "durationSecs": 1856,
+    "duration": "0:30:56",
+    "normalized": true
   }
 ]
